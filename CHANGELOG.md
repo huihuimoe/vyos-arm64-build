@@ -1,58 +1,76 @@
 ## vyos-1x
-- smoketest: T9622: verify PIDs of all FRR daemons after every test
-   - PR: vyos/vyos-1x#5652
-- T9662: raise ConfigError if TACACS is configured without a server
-   - PR: vyos/vyos-1x#5667
-- T9605: system-option: do not fail commits on dynamic debug writes
-   - PR: vyos/vyos-1x#5660
-- T9621: Fix firewall negated time weekdays
-   - PR: vyos/vyos-1x#5657
-- conf-mode: T9672: add missing f-string prefixes to error messages
-   - PR: vyos/vyos-1x#5675
-- configd: T9515: render FRR unless a routing script failed
-   - PR: vyos/vyos-1x#5635
-- dhcp-server: T9674: enforce Kea data directory ownership on every commit
-   - PR: vyos/vyos-1x#5677
-- T9508: add support for completion of values of reference tree paths
-   - PR: vyos/vyos-1x#5592
-- op-mode: T9667: raise an error for an unknown protocol in reset vpn
-   - PR: vyos/vyos-1x#5671
-- wan-load-balancing: T9671: show the warning for an empty firewall group
-   - PR: vyos/vyos-1x#5674
-- remote: T9619: Fix commit-archive in a VRF for non-root users
-   - PR: vyos/vyos-1x#5656
-- tech-support: T9654: Enhance archive security by permissions
-   - PR: vyos/vyos-1x#5668
-- firewall: T9463: fix migration repointing rules at the wrong group
-   - PR: vyos/vyos-1x#5559
-- vpp: T9524: Fix VPP restart after a crash
-   - PR: vyos/vyos-1x#5669
-- dhcpv6: T9689: accept static mappings without address or prefix
-   - PR: vyos/vyos-1x#5682
-- vyos-netlinkd: T9675: fix DHCPv6-PD loss after a short carrier drop
-   - PR: vyos/vyos-1x#5681
-- T7634: openvpn: create the interface before starting the daemon
-   - PR: vyos/vyos-1x#5680
+- tech-support: T9684: Fix crashes and wrong data in 
+   - PR: vyos/vyos-1x#5678
+- ipsec: T9710: Do not initiate passthrough children on peer reset
+   - PR: vyos/vyos-1x#5688
+- container: T9581: check Kernel modules are available instead of loading them
+   - PR: vyos/vyos-1x#5650
+- op-mode: T9714: wait for udev before adding a RAID member and report mdadm errors
+   - PR: vyos/vyos-1x#5686
+- pppoe: T9694: on-demand link must not override the primary default route
+   - PR: vyos/vyos-1x#5684
+- xml: T9565: escape a percent sign in the default shown in the help
+   - PR: vyos/vyos-1x#5625
+- pki: T9656: replace deprecated naive UTC datetime helpers
+   - PR: vyos/vyos-1x#5665
+- container: T9602: allow arguments to be set without a command
+   - PR: vyos/vyos-1x#5642
+- lldp: T9666: require longitude for coordinate-based location
+   - PR: vyos/vyos-1x#5670
+- sudoers: T9600: Remove unused %users NOPASSWD rule for sudo-users
+   - PR: vyos/vyos-1x#5639
+- op-mode: T9655: read shadow file directly in show users instead of spwd
+   - PR: vyos/vyos-1x#5664
+- T9328: Telegraf: Add prometheus input to telegraf
+   - PR: vyos/vyos-1x#5561
+- T9686: openvpn: keep the site-to-site timeout at 60 seconds
+   - PR: vyos/vyos-1x#5689
+- T9639: system-option: do not fail the boot config load when kexec fails
+   - PR: vyos/vyos-1x#5679
+- wwan: T9746: add HP lt4120 Snapdragon X5 LTE WWAN M.2 modem support
+   - PR: vyos/vyos-1x#5695
+- login: T9738: honour "disable" on TACACS servers
+   - PR: vyos/vyos-1x#5692
+- router-advert: T9739: fix TypeError on invalid nat64prefix length
+   - PR: vyos/vyos-1x#5693
+- event-handler: T9740: do not fail on journal entries without SYSLOG_IDENTIFIER
+   - PR: vyos/vyos-1x#5694
+- snmp: T9737: fix IPv6 trap-target address in snmpd.conf
+   - PR: vyos/vyos-1x#5691
+- dhcp-server: T9748: Make the server leases' raw output serializable
+   - PR: vyos/vyos-1x#5698
+- vpp: T9742: Restart with the previous configuration after an apply error
+   - PR: vyos/vyos-1x#5699
+- vpp: T9702: Keep promiscuous mode on bridge and xconnect members
+   - PR: vyos/vyos-1x#5685
 
 
 ## vyos-build
-- frr: T9622: fix nhrpd use-after-free on GRE tunnel deletion
-   - PR: vyos/vyos-build#1357
-- Kernel: T9682: Update Linux Kernel to 6.18.65
-   - PR: vyos/vyos-build#1373
-- Kernel: T9682: perf jitdump: include linux/string.h for strlcpy()
-   - PR: vyos/vyos-build#1374
-- T9483: frr: enhance performance of clear bgp
-   - PR: vyos/vyos-build#1372
-- T9705: frr: backport small bgpd fixes
-   - PR: vyos/vyos-build#1379
-- T9711: Modify PR rules to allow the revert operation label
-   - PR: vyos/vyos-build#1378
-- T9211: Update accel-ppp-ng version to 0b30c7b
-   - PR: vyos/vyos-build#1376
-- accel-ppp-ng: T7935: link against VPP packages from the APT repository
-   - PR: vyos/vyos-build#1377
-- netavark: T9680: nft: only skip ct invalid drop rule if it exists for this bridge
-   - PR: vyos/vyos-build#1380
+- T9687: frr: patch to fix missing bgp routes on flap
+   - PR: vyos/vyos-build#1382
+- container: T9581: verify host Kernel loads modules on demand
+   - PR: vyos/vyos-build#1362
+- smoketest: T9714: fail RAID1 test immediately when adding the member fails
+   - PR: vyos/vyos-build#1381
+- docker: T9651: pin the opam installer and open-vmdk downloads
+   - PR: vyos/vyos-build#1368
+- image-build: T9649: fail the build when a command is killed by a signal
+   - PR: vyos/vyos-build#1367
+- docker: T9650: update Go to 1.26.11 and verify its checksum
+   - PR: vyos/vyos-build#1369
+- Kernel: T9233: enable CONFIG_UIO_HV_GENERIC (x86)
+   - PR: vyos/vyos-build#1383
+- oci: T9581: disable Ubuntu (25.04+) AppArmor profile on GitHub runners
+   - PR: vyos/vyos-build#1385
+- github: T9646: fail trigger jobs when the dispatch call fails
+   - PR: vyos/vyos-build#1366
+- github: T9652: least-privilege token permissions for trigger workflows
+   - PR: vyos/vyos-build#1370
+- smoketest: T9629: name cloud-init NICs through set-name with spaced names
+   - PR: vyos/vyos-build#1375
+- wpa: T9761: use wpa 2.11-8 from upstream Debian sources
+   - PR: vyos/vyos-build#1386
+- wpa: T9761: remove the now-unused build script
+   - PR: vyos/vyos-build#1387
 
 
