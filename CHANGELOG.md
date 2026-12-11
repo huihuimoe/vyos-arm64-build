@@ -1,76 +1,36 @@
 ## vyos-1x
-- tech-support: T9684: Fix crashes and wrong data in 
-   - PR: vyos/vyos-1x#5678
-- ipsec: T9710: Do not initiate passthrough children on peer reset
-   - PR: vyos/vyos-1x#5688
-- container: T9581: check Kernel modules are available instead of loading them
-   - PR: vyos/vyos-1x#5650
-- op-mode: T9714: wait for udev before adding a RAID member and report mdadm errors
-   - PR: vyos/vyos-1x#5686
-- pppoe: T9694: on-demand link must not override the primary default route
-   - PR: vyos/vyos-1x#5684
-- xml: T9565: escape a percent sign in the default shown in the help
-   - PR: vyos/vyos-1x#5625
-- pki: T9656: replace deprecated naive UTC datetime helpers
-   - PR: vyos/vyos-1x#5665
-- container: T9602: allow arguments to be set without a command
-   - PR: vyos/vyos-1x#5642
-- lldp: T9666: require longitude for coordinate-based location
-   - PR: vyos/vyos-1x#5670
-- sudoers: T9600: Remove unused %users NOPASSWD rule for sudo-users
-   - PR: vyos/vyos-1x#5639
-- op-mode: T9655: read shadow file directly in show users instead of spwd
-   - PR: vyos/vyos-1x#5664
-- T9328: Telegraf: Add prometheus input to telegraf
-   - PR: vyos/vyos-1x#5561
-- T9686: openvpn: keep the site-to-site timeout at 60 seconds
-   - PR: vyos/vyos-1x#5689
-- T9639: system-option: do not fail the boot config load when kexec fails
-   - PR: vyos/vyos-1x#5679
-- wwan: T9746: add HP lt4120 Snapdragon X5 LTE WWAN M.2 modem support
-   - PR: vyos/vyos-1x#5695
-- login: T9738: honour "disable" on TACACS servers
-   - PR: vyos/vyos-1x#5692
-- router-advert: T9739: fix TypeError on invalid nat64prefix length
-   - PR: vyos/vyos-1x#5693
-- event-handler: T9740: do not fail on journal entries without SYSLOG_IDENTIFIER
-   - PR: vyos/vyos-1x#5694
-- snmp: T9737: fix IPv6 trap-target address in snmpd.conf
-   - PR: vyos/vyos-1x#5691
-- dhcp-server: T9748: Make the server leases' raw output serializable
-   - PR: vyos/vyos-1x#5698
-- vpp: T9742: Restart with the previous configuration after an apply error
-   - PR: vyos/vyos-1x#5699
-- vpp: T9702: Keep promiscuous mode on bridge and xconnect members
-   - PR: vyos/vyos-1x#5685
+- github: T9767: remove "Migration from a Vyatta component" from the PR template
+   - PR: vyos/vyos-1x#5706
+- configdep: T9763: clear module level dependency_list before commit
+   - PR: vyos/vyos-1x#5704
+- T9764: Update vyos-commitd for parity with vyos-configd
+   - PR: vyos/vyos-1x#5705
+- configd: T9762: do not fall back on a slow vyos-configd init reply
+   - PR: vyos/vyos-1x#5708
+- firewall: T9670: ignore comments in /etc/services when validating service names
+   - PR: vyos/vyos-1x#5673
+- T8957: add vyconf support for comment operation
+   - PR: vyos/vyos-1x#5701
+- load-balancing: T9466: Fix listen-address check for VRRP, boot and wildcard addresses
+   - PR: vyos/vyos-1x#5712
+- T9691: Apply per-port flags when member joins bridge after bridge commit
+   - PR: vyos/vyos-1x#5687
+- migration: T9637: fix migration leaf node -> tag node in dns-forwarding/3-to-4
+   - PR: vyos/vyos-1x#5713
+- T9797: revert T9762: do not fall back on a slow vyos-configd init reply
+   - PR: vyos/vyos-1x#5716
+- vpp: T9778: Fix gaps in the rollback after a failed VPP commit or crash
+   - PR: vyos/vyos-1x#5711
+- build: T9439: quieter and parallel XML template generation
+   - PR: vyos/vyos-1x#5542
 
 
 ## vyos-build
-- T9687: frr: patch to fix missing bgp routes on flap
-   - PR: vyos/vyos-build#1382
-- container: T9581: verify host Kernel loads modules on demand
-   - PR: vyos/vyos-build#1362
-- smoketest: T9714: fail RAID1 test immediately when adding the member fails
-   - PR: vyos/vyos-build#1381
-- docker: T9651: pin the opam installer and open-vmdk downloads
-   - PR: vyos/vyos-build#1368
-- image-build: T9649: fail the build when a command is killed by a signal
-   - PR: vyos/vyos-build#1367
-- docker: T9650: update Go to 1.26.11 and verify its checksum
-   - PR: vyos/vyos-build#1369
-- Kernel: T9233: enable CONFIG_UIO_HV_GENERIC (x86)
-   - PR: vyos/vyos-build#1383
-- oci: T9581: disable Ubuntu (25.04+) AppArmor profile on GitHub runners
-   - PR: vyos/vyos-build#1385
-- github: T9646: fail trigger jobs when the dispatch call fails
-   - PR: vyos/vyos-build#1366
-- github: T9652: least-privilege token permissions for trigger workflows
-   - PR: vyos/vyos-build#1370
-- smoketest: T9629: name cloud-init NICs through set-name with spaced names
-   - PR: vyos/vyos-build#1375
-- wpa: T9761: use wpa 2.11-8 from upstream Debian sources
-   - PR: vyos/vyos-build#1386
-- wpa: T9761: remove the now-unused build script
-   - PR: vyos/vyos-build#1387
+- T9768: Update kernel version to 6.18.67
+   - PR: vyos/vyos-build#1389
+- T9760: Update accel-ppp-ng to d7ea740
+   - PR: vyos/vyos-build#1390
+- T9589: openvpn: bump to 2.7.10
+   - PR: vyos/vyos-build#1388
 
 
