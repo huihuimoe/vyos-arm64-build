@@ -1,36 +1,80 @@
 ## vyos-1x
-- github: T9767: remove "Migration from a Vyatta component" from the PR template
-   - PR: vyos/vyos-1x#5706
-- configdep: T9763: clear module level dependency_list before commit
-   - PR: vyos/vyos-1x#5704
-- T9764: Update vyos-commitd for parity with vyos-configd
-   - PR: vyos/vyos-1x#5705
-- configd: T9762: do not fall back on a slow vyos-configd init reply
-   - PR: vyos/vyos-1x#5708
-- firewall: T9670: ignore comments in /etc/services when validating service names
-   - PR: vyos/vyos-1x#5673
-- T8957: add vyconf support for comment operation
-   - PR: vyos/vyos-1x#5701
-- load-balancing: T9466: Fix listen-address check for VRRP, boot and wildcard addresses
-   - PR: vyos/vyos-1x#5712
-- T9691: Apply per-port flags when member joins bridge after bridge commit
-   - PR: vyos/vyos-1x#5687
-- migration: T9637: fix migration leaf node -> tag node in dns-forwarding/3-to-4
-   - PR: vyos/vyos-1x#5713
-- T9797: revert T9762: do not fall back on a slow vyos-configd init reply
-   - PR: vyos/vyos-1x#5716
-- vpp: T9778: Fix gaps in the rollback after a failed VPP commit or crash
-   - PR: vyos/vyos-1x#5711
-- build: T9439: quieter and parallel XML template generation
-   - PR: vyos/vyos-1x#5542
+- vyos-netlinkd: T9678: restart DHCP clients on QinQ interfaces after link up
+   - PR: vyos/vyos-1x#5726
+- T9711: Modify PR rules to allow the revert operation label [vyos-1x]
+   - PR: vyos/vyos-1x#5718
+- configfs: T9744: stop writing behind the config session mount
+   - PR: vyos/vyos-1x#5514
+- op-mode: T9805: fix QAT device completion
+   - PR: vyos/vyos-1x#5732
+- T8199: IPSec add CLI for half-open IKE_SA and DoS protection tuning
+   - PR: vyos/vyos-1x#5719
+- vyos-netlinkd: T9807: restore IPv6 link-local address after link down/up
+   - PR: vyos/vyos-1x#5727
+- qat: T9236: report actual QAT device state instead of configuration state
+   - PR: vyos/vyos-1x#5422
+- T9695: Report VPP failures and check interfaces after each commit
+   - PR: vyos/vyos-1x#5696
+- dhcp-server: T9202: add client identifier to DHCPv4 lease output
+   - PR: vyos/vyos-1x#5394
+- mpls: T9518: enable MPLS on the VPP interfaces
+   - PR: vyos/vyos-1x#5595
+- vpp: T9825: Fix lost commits and missing NIC in the failure handler
+   - PR: vyos/vyos-1x#5735
+- vpp: T9829: Fix the NIC max MTU calculation
+   - PR: vyos/vyos-1x#5734
+- op-mode: T9831: report full Secure Boot state and boot chain signatures 
+   - PR: vyos/vyos-1x#5736
+- op-mode: T9831: show signing certificate and issuer chain in secure-boot detail
+   - PR: vyos/vyos-1x#5744
+- interfaces: T9630: rename an ethernet interface with a single command
+   - PR: vyos/vyos-1x#5729
+- vpp: T9776: Apply only CGNAT interface changes on commit
+   - PR: vyos/vyos-1x#5709
+- container: T9817: always provide podman with the VyOS storage location
+   - PR: vyos/vyos-1x#5733
+- debian: T9852: remove obsolete haveged dependency
+   - PR: vyos/vyos-1x#5748
+- op-mode: T9861: Show VPP process and configuration state separately
+   - PR: vyos/vyos-1x#5753
+- vpp: T9841: Roll back VPP when a dependent, removal or driver override fails
+   - PR: vyos/vyos-1x#5739
+- smoketest: T9744: verify a user can change their own password via SSH
+   - PR: vyos/vyos-1x#5741
+- firewall: T9845: allow sslvpn interfaces as zone members
+   - PR: vyos/vyos-1x#5743
+- vyos-1x: T8406: CLI support for IPv6 IPFIX collector
+   - PR: vyos/vyos-1x#5740
+- Revert "dhcp: T9167: align Kea HA timer defaults with Kea ARM"
+   - PR: vyos/vyos-1x#5754
+- vpp: T9857: Restore a VPP interface when its change fails
+   - PR: vyos/vyos-1x#5755
 
 
 ## vyos-build
-- T9768: Update kernel version to 6.18.67
-   - PR: vyos/vyos-build#1389
-- T9760: Update accel-ppp-ng to d7ea740
-   - PR: vyos/vyos-build#1390
-- T9589: openvpn: bump to 2.7.10
-   - PR: vyos/vyos-build#1388
+- container: T9752: remove CLI support for watchdog
+   - PR: vyos/vyos-build#1393
+- Kernel: T9810: Update Linux Kernel to 6.18.68
+   - PR: vyos/vyos-build#1397
+- build: T9744: drop unionfs-fuse now that CStore uses overlayfs
+   - PR: vyos/vyos-build#1311
+- smoketest: T9831: validate the extended "show secure-boot" output
+   - PR: vyos/vyos-build#1399
+- Revert "wpa: T9761: use wpa 2.11-8 from upstream Debian sources"
+   - PR: vyos/vyos-build#1401
+- smoketest: T9630: cover renaming ethernet interfaces
+   - PR: vyos/vyos-build#1396
+- Kernel: T9309: ipt-netflow: update to 3cc6a62 to fix IN_PKTS always exported as zero
+   - PR: vyos/vyos-build#1394
+- smoketest: T9831: match the signer and issuer chain in "show secure-boot detail"
+   - PR: vyos/vyos-build#1405
+- Kernel: T9858: Update Linux Kernel to 6.18.70
+   - PR: vyos/vyos-build#1406
+- smoketest: T9780: cover a set-name VyOS can not apply and VLANs by ID
+   - PR: vyos/vyos-build#1398
+- Revert "wpa: T9761: remove the now-unused build script"
+   - PR: vyos/vyos-build#1407
+- smoketest: T9851: report installation and test durations
+   - PR: vyos/vyos-build#1403
 
 
