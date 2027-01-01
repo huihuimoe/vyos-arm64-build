@@ -1,80 +1,60 @@
 ## vyos-1x
-- vyos-netlinkd: T9678: restart DHCP clients on QinQ interfaces after link up
-   - PR: vyos/vyos-1x#5726
-- T9711: Modify PR rules to allow the revert operation label [vyos-1x]
-   - PR: vyos/vyos-1x#5718
-- configfs: T9744: stop writing behind the config session mount
-   - PR: vyos/vyos-1x#5514
-- op-mode: T9805: fix QAT device completion
-   - PR: vyos/vyos-1x#5732
-- T8199: IPSec add CLI for half-open IKE_SA and DoS protection tuning
-   - PR: vyos/vyos-1x#5719
-- vyos-netlinkd: T9807: restore IPv6 link-local address after link down/up
-   - PR: vyos/vyos-1x#5727
-- qat: T9236: report actual QAT device state instead of configuration state
-   - PR: vyos/vyos-1x#5422
-- T9695: Report VPP failures and check interfaces after each commit
-   - PR: vyos/vyos-1x#5696
-- dhcp-server: T9202: add client identifier to DHCPv4 lease output
-   - PR: vyos/vyos-1x#5394
-- mpls: T9518: enable MPLS on the VPP interfaces
-   - PR: vyos/vyos-1x#5595
-- vpp: T9825: Fix lost commits and missing NIC in the failure handler
-   - PR: vyos/vyos-1x#5735
-- vpp: T9829: Fix the NIC max MTU calculation
-   - PR: vyos/vyos-1x#5734
-- op-mode: T9831: report full Secure Boot state and boot chain signatures 
-   - PR: vyos/vyos-1x#5736
-- op-mode: T9831: show signing certificate and issuer chain in secure-boot detail
-   - PR: vyos/vyos-1x#5744
-- interfaces: T9630: rename an ethernet interface with a single command
-   - PR: vyos/vyos-1x#5729
-- vpp: T9776: Apply only CGNAT interface changes on commit
-   - PR: vyos/vyos-1x#5709
-- container: T9817: always provide podman with the VyOS storage location
-   - PR: vyos/vyos-1x#5733
-- debian: T9852: remove obsolete haveged dependency
-   - PR: vyos/vyos-1x#5748
-- op-mode: T9861: Show VPP process and configuration state separately
-   - PR: vyos/vyos-1x#5753
-- vpp: T9841: Roll back VPP when a dependent, removal or driver override fails
-   - PR: vyos/vyos-1x#5739
-- smoketest: T9744: verify a user can change their own password via SSH
-   - PR: vyos/vyos-1x#5741
-- firewall: T9845: allow sslvpn interfaces as zone members
-   - PR: vyos/vyos-1x#5743
-- vyos-1x: T8406: CLI support for IPv6 IPFIX collector
-   - PR: vyos/vyos-1x#5740
-- Revert "dhcp: T9167: align Kea HA timer defaults with Kea ARM"
-   - PR: vyos/vyos-1x#5754
-- vpp: T9857: Restore a VPP interface when its change fails
-   - PR: vyos/vyos-1x#5755
+- wireless: T9844: write the configured WEP keys to hostapd.conf
+   - PR: vyos/vyos-1x#5757
+- smoketest: T9860: Add VPP reboot test profiles and state check
+   - PR: vyos/vyos-1x#5756
+- haproxy: T7304: add alpn to select HTTP/1.1 and/or HTTP/2
+   - PR: vyos/vyos-1x#5760
+- wireless: T9844: drop 32 hex digit WEP key from smoketest
+   - PR: vyos/vyos-1x#5766
+- wlb: T9697: migrate rule interfaces without interface-health
+   - PR: vyos/vyos-1x#5762
+- vpp: T9879: Show missing boot failure reasons in "show vpp status"
+   - PR: vyos/vyos-1x#5763
+- grub: T9923: stop signed GRUB from booting an attached install medium
+   - PR: vyos/vyos-1x#5769
+- pppoe: T9713: reject connect-on-demand with IPv6 address autoconf
+   - PR: vyos/vyos-1x#5765
+- pppoe-server: T9751: Support VLAN ranges on VPP interfaces
+   - PR: vyos/vyos-1x#5707
+- ethernet: T9610: allow disable-flow-control on i40e/ice again
+   - PR: vyos/vyos-1x#5768
+- interfaces: T9935: wwan: suppress mmcli output on bearer cleanup
+   - PR: vyos/vyos-1x#5773
+- vpp: T9911: Fix change and delete of teb and erspan GRE tunnels
+   - PR: vyos/vyos-1x#5771
+- interfaces: T9919: reduce commit cost of interfaces with many VLANs
+   - PR: vyos/vyos-1x#5764
+- haproxy: T9927: do not set "timeout tunnel" unless configured
+   - PR: vyos/vyos-1x#5772
+- image: T9403: preserve ownership of /config entries on image upgrade
+   - PR: vyos/vyos-1x#5535
+- tunnel: T9809: only change a tunnel when one of its options changed
+   - PR: vyos/vyos-1x#5730
+- tunnel: T9803: apply changed parameters to an existing ip6gre tunnel
+   - PR: vyos/vyos-1x#5728
+- op-mode: T9943: disable numparse in tabulate of show system image
+   - PR: vyos/vyos-1x#5779
 
 
 ## vyos-build
-- container: T9752: remove CLI support for watchdog
-   - PR: vyos/vyos-build#1393
-- Kernel: T9810: Update Linux Kernel to 6.18.68
-   - PR: vyos/vyos-build#1397
-- build: T9744: drop unionfs-fuse now that CStore uses overlayfs
-   - PR: vyos/vyos-build#1311
-- smoketest: T9831: validate the extended "show secure-boot" output
-   - PR: vyos/vyos-build#1399
-- Revert "wpa: T9761: use wpa 2.11-8 from upstream Debian sources"
-   - PR: vyos/vyos-build#1401
-- smoketest: T9630: cover renaming ethernet interfaces
-   - PR: vyos/vyos-build#1396
-- Kernel: T9309: ipt-netflow: update to 3cc6a62 to fix IN_PKTS always exported as zero
-   - PR: vyos/vyos-build#1394
-- smoketest: T9831: match the signer and issuer chain in "show secure-boot detail"
-   - PR: vyos/vyos-build#1405
-- Kernel: T9858: Update Linux Kernel to 6.18.70
-   - PR: vyos/vyos-build#1406
-- smoketest: T9780: cover a set-name VyOS can not apply and VLANs by ID
-   - PR: vyos/vyos-build#1398
-- Revert "wpa: T9761: remove the now-unused build script"
-   - PR: vyos/vyos-build#1407
-- smoketest: T9851: report installation and test durations
-   - PR: vyos/vyos-build#1403
+- smoketest: T9860: Add VPP reboot test
+   - PR: vyos/vyos-build#1408
+- Kernel: T9914: use lightweight tags for Intel NIC driver versions
+   - PR: vyos/vyos-build#1413
+- haproxy: T9880: upgrade package to Debian version 3.0.35-1~bpo12+1
+   - PR: vyos/vyos-build#1410
+- build: T9915: remove leftover files from the assembled ISO image
+   - PR: vyos/vyos-build#1412
+- oci: T9894: remove CLI node for OpenVPN offload option (DCO)
+   - PR: vyos/vyos-build#1409
+- smoketest: T9923: boot the installed UEFI system with the ISO attached
+   - PR: vyos/vyos-build#1414
+- testsuite: T9403: check /config ownership survives an image upgrade
+   - PR: vyos/vyos-build#1411
+- Kernel: T9939: Update Linux Kernel to 6.18.71
+   - PR: vyos/vyos-build#1415
+- smoketest: T9942: strip charset and C0 control sequences from console log
+   - PR: vyos/vyos-build#1416
 
 
